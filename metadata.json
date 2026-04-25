@@ -1,0 +1,34 @@
+{
+  "videos": [
+    {
+      "filename": "video1.mp4",
+      "title": "Video 1 Title",
+      "description": "Description for video 1",
+      "tags": ["tag1", "tag2"]
+    },
+    {
+      "filename": "video2.mp4",
+      "title": "Video 2 Title",
+      "description": "Description for video 2",
+      "tags": ["tag1", "tag2"]
+    },
+    {
+      "filename": "video3.mp4",
+      "title": "Video 3 Title",
+      "description": "Description for video 3",
+      "tags": ["tag1", "tag2"]
+    },
+    {
+      "filename": "video4.mp4",
+      "title": "Video 4 Title",
+      "description": "Description for video 4",
+      "tags": ["tag1", "tag2"]
+    },
+    {
+      "filename": "video5.mp4",
+      "title": "Video 5 Title",
+      "description": "Description for video 5",
+      "tags": ["tag1", "tag2"]
+    }
+  ]
+}
